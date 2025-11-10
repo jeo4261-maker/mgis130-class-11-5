@@ -1,0 +1,21 @@
+{
+  "name": "competitor-stock-dashboard",
+  "version": "1.0.0",
+  "description": "Business intelligence dashboard for tracking competitor stock performance in the technology sector",
+  "main": "index.html",
+  "scripts": {
+    "dev": "vercel dev",
+    "deploy": "vercel --prod"
+  },
+  "keywords": [
+    "dashboard",
+    "stocks",
+    "business-intelligence",
+    "competitive-analysis",
+    "vercel"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {}
+}
